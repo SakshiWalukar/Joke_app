@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<h1>Joke Genration App</h1>
+
+  <div class="container">
+    
+    <span id="spl">Select Category</span>
+    <div class="id1">
+      <label>
+        <input class="category"type="checkbox" value="Custom" id="Custom">
+        Custom
+      </label>
+      <label>
+        <input class="category" type="checkbox" value="Programming" id="Programming">
+        <span class="p1">Programming</span>
+      </label>
+      <label>
+        <input class="category" type="checkbox" value="Misc" id="Misc">
+        <span class="p1">Misc</span>
+      </label>
+      <label>
+        <input class="category" type="checkbox" value="Spooky" id="Spooky">
+        <span class="p1">Spooky</span>
+      </label>
+    </div>
+    <span id="sp2">Select Flags to Blacklist</span>
+    <div class="id2">
+      <label><input class="flag" type="checkbox" value="nsfw"> NSFW</label>
+      <label><input class="flag" type="checkbox" value="religious"> Religious</label>
+      <label><input class="flag" type="checkbox" value="political"> Political</label>
+      <label><input class="flag" type="checkbox" value="racist"> Racist</label>
+    </div>
+
+    
+    <span id="sp3">Select Joke Type</span>
+    <div class="id3">
+      <label><input type="checkbox" id="single"> Single</label>
+      <label><input type="checkbox" id="two-part"> Two Part</label>
+    </div>
+
+    <span id="sp4">Select Language</span>
+    <div class="id4">
+      <select id="language">
+        <option value="en">English</option>
+        <option value="de">German</option>
+        <option value="es">Spanish</option>
+        <option value="fr">French</option>
+        <option value="cs">Czech</option>
+      </select>
+    </div>
+
+    <span id="sp5">Select Amount of Jokes</span>
+    <div class="id5">
+      <input type="number" id="amount" min="1" max="10" value="1">
+    </div>
+  </div>
+
+  <div class="b1">
+    <button onclick="getJokes()">Get Joke</button>
+    <p id="joke"></p>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
